@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 3858512,
       "digest": "sha256:320769010e07630a6bbe4f0b03650ef15f2a8541567526a49db66bbc36040f4b",
-      "download_count": 75,
+      "download_count": 77,
       "created_at": "2026-07-30T09:55:22Z",
       "updated_at": "2026-07-30T09:55:23Z",
       "browser_download_url": "https://github.com/zdyxry/tokui/releases/download/v0.12.0/tokui_linux_x86_64.tar.gz"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 3800141,
       "digest": "sha256:5b5a551178f9058cb4a32fb4577b3c5469274b4c5da7222f66be6b7fb0226b78",
-      "download_count": 22,
+      "download_count": 30,
       "created_at": "2026-07-30T09:55:22Z",
       "updated_at": "2026-07-30T09:55:22Z",
       "browser_download_url": "https://github.com/zdyxry/tokui/releases/download/v0.12.0/tokui_windows_x86_64.zip"
